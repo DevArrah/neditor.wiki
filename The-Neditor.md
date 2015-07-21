@@ -1,0 +1,1 @@
+The neditor is a browser-based wysiwyg rich text editor that you can use to create files with the appropriate nedit markup. 
